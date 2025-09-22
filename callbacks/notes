@@ -1,0 +1,17 @@
+What is Async Programming
+
+ANS:- Async programming in javascript is a programming paradigm thet allows you to write non-blocking code that doesn't block the main thread of excution. IT enables js code to handle time-consuming operations such as fetcing data from a remote server or reading data from a file without blocking the execution of other code.
+
+Traditionally, js is a single-threaded language, which means that it can only execute one task at a time. This can cause problems when trying to perform  tasks that are time-consuming such as making an HTTP request, where the code has to wait for a response from the server before it can continue executing. This can result in the code apperaing to hang or freeze.
+
+
+To solve this problem. js introduced the concept of asyncronous programming, which allows you to write non-blocking code that can execute other tasks while it waits for a time-consuming task to complete. This is achived using callback finctions, promises, and async/await keywords.
+
+
+
+Callback function:- Callback functions are functions that are passed as arguments to other functions and are called when that fucntion has completed its task. Callback are useful for handling asyncronous operations such as making an HTTP request.
+
+
+Promises:- Promises are objects that represent the evantual completion or failure of an asyncromous operation and can be used to chain multiple asyncronous operations together.
+
+Async/await :-  Async/await is a newer and more convenient way to handle asynchronous operations in JS. It allows you to write asynchronous code that looks synchonous and is easier to read and maintain. THe "async" keyword is used to indicate that a function is asynchonous, and "await" keyword is used to wait for the completion of an asynchronous operation.
